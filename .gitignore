@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Environment files: never commit real values. Only .env.example is tracked.
+.env
+.env.*
+*.env
+!.env.example
+
+# Secrets and keys
+*.pem
+*.key
+
+# Build output
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Deploy tooling
+.vercel/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Local agent settings
+.claude/settings.local.json
